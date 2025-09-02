@@ -1,0 +1,77 @@
+body {
+    background-color: #eef3f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+}
+
+h1 {
+    color: red;
+    text-align: center;
+    padding: 20px 0;
+    background-color: #161616;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin: 0 0 20px 0;
+}
+
+h2 {
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #2e2c2c;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+ol, ul {
+    padding-left: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+table tr:nth-child {
+    background-color: #f9f9f9;
+}
+
+img {
+    display: block;
+    margin: 10px auto;
+    max-width: 60%;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+a {
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+body.pagina2 {
+    background-color: #292929;
+    color: #f9f9f9;
+}
